@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Chonadel Terrado, web developer and BS Information Technology student at Caraga State University.">
+  <title>Chonadel Terrado | Web Developer</title>
+  <link rel="icon" href="data:,">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="wrap nav">
+    <a class="brand" href="#home">Chonadel Terrado</a>
+    <button id="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul id="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Chonadel Terrado</h1>
+        <p class="role">Web Developer</p>
+        <p>I build clean, responsive websites and keep learning the tools that make them better.</p>
+        <p class="actions">
+          <a class="btn" href="#contact">Contact me</a>
+          <a class="btn outline" href="https://github.com/chona-afk" target="_blank" rel="noopener">View my GitHub</a>
+        </p>
+      </div>
+      <img class="photo" src="images/myprofilephototerrado.jpg" alt="Portrait of Chonadel Terrado" width="720" height="720">
+    </div>
+  </section>
+
+  <section id="about" class="wrap split">
+    <h2>About me</h2>
+    <div>
+      <p>I am a BS Information Technology student at Caraga State University, based in Butuan City. I enjoy turning ideas into websites that are simple to use and pleasant to look at.</p>
+      <p>My interests cover front-end and back-end development, and I use AI-assisted tools to learn faster and check my work. I aim to write code that I understand and can explain.</p>
+      <h3>Education</h3>
+      <p><strong>BS Information Technology</strong><br>Caraga State University</p>
+    </div>
+  </section>
+
+  <section id="experience" class="wrap split">
+    <h2>Experience</h2>
+    <ol class="list">
+      <li><h3>Personal portfolio website</h3><p class="meta">IT 110 Web Systems and Technologies</p><p>Built a responsive portfolio with semantic HTML, CSS Flexbox and Grid, and JavaScript.</p></li>
+      <li><h3>Front-end development practice</h3><p class="meta">Academic and self-directed learning</p><p>Practiced building interfaces with JavaScript, React, Vite and Tailwind CSS.</p></li>
+      <li><h3>Back-end and database learning</h3><p class="meta">Academic and self-directed learning</p><p>Studied server-side basics with Node.js and Python, and data handling with PostgreSQL.</p></li>
+      <li><h3>AI-assisted development</h3><p class="meta">Self-directed learning</p><p>Used Claude Code and prompt engineering to plan, debug and improve code.</p></li>
+    </ol>
+  </section>
+
+  <section id="skills" class="wrap split">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><h3>Technical skills</h3><ul><li>Responsive web design</li><li>Front-end development</li><li>Basic back-end and database work</li><li>Version control with Git and GitHub</li><li>Debugging and testing</li></ul></div>
+      <div><h3>Soft skills</h3><ul><li>Communication</li><li>Teamwork</li><li>Problem solving</li><li>Time management</li><li>Willingness to learn</li></ul></div>
+      <div><h3>Frontend</h3><ul><li>JavaScript</li><li>React + Vite</li><li>Tailwind CSS</li></ul></div>
+      <div><h3>Backend</h3><ul><li>Node.js</li><li>Python</li><li>PostgreSQL</li></ul></div>
+      <div><h3>AI-assisted development</h3><ul><li>Claude Code</li><li>Prompt Engineering</li></ul></div>
+      <div><h3>DevOps and cloud</h3><ul><li>GitHub Actions</li><li>AWS</li></ul></div>
+    </div>
+  </section>
+
+  <section id="certifications" class="wrap">
+    <h2>Certifications</h2>
+    <p>Sololearn course certificates. Select one to view it larger.</p>
+    <div class="certs">
+      <button class="cert" data-src="images/certificate-html.png"><img src="images/certificate-html.png" alt="Introduction to HTML certificate"><span>Introduction to HTML</span><small>30 September 2026</small></button>
+      <button class="cert" data-src="images/certificate-css.png"><img src="images/certificate-css.png" alt="Introduction to CSS certificate"><span>Introduction to CSS</span><small>3 October 2026</small></button>
+      <button class="cert" data-src="images/certificate-javascript.png"><img src="images/certificate-javascript.png" alt="Introduction to JavaScript certificate"><span>Introduction to JavaScript</span><small>10 October 2026</small></button>
+    </div>
+  </section>
+
+  <section id="contact" class="wrap split">
+    <h2>Contact</h2>
+    <div>
+      <address>
+        Purok 5 Octagon, Butuan City<br>
+        <a href="tel:+639351411994">09351411994</a><br>
+        <a href="mailto:chonadel.terrado@carsu.edu.ph">chonadel.terrado@carsu.edu.ph</a><br>
+        <a href="https://github.com/chona-afk" target="_blank" rel="noopener">github.com/chona-afk</a>
+      </address>
+      <form id="contact-form">
+        <label>Your name <input name="name" required></label>
+        <label>Message <textarea name="message" rows="5" required></textarea></label>
+        <button class="btn" type="submit">Open email draft</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">© <span id="year"></span> Chonadel Terrado</footer>
+
+<dialog id="viewer">
+  <button id="close-viewer" class="btn">Close</button>
+  <img id="viewer-img" src="images/certificate-html.png" alt="">
+</dialog>
+<script src="js/script.js"></script>
+</body>
+</html>
